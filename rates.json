@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T05:09:56Z",
+  "updated_at": "2026-12-01T05:24:57Z",
   "rates": {
     "USD_NGN": {
       "foreign": "USD",
@@ -8,11 +8,11 @@
       "country": "Nigeria",
       "sym": "\u20a6",
       "parallel_label": "Parallel market",
-      "parallel_rate": 1444.4,
+      "parallel_rate": 1444.29,
       "cbn_rate": 1370.89,
-      "spread": 73.51,
-      "spread_pct": 5.36,
-      "fetched_at": "2026-12-01 05:09"
+      "spread": 73.4,
+      "spread_pct": 5.35,
+      "fetched_at": "2026-12-01 05:24"
     },
     "GBP_NGN": {
       "foreign": "GBP",
@@ -21,11 +21,11 @@
       "country": "Nigeria",
       "sym": "\u20a6",
       "parallel_label": "Parallel market",
-      "parallel_rate": 1884.57,
+      "parallel_rate": 1884.03,
       "cbn_rate": 1758.32,
-      "spread": 126.25,
-      "spread_pct": 7.18,
-      "fetched_at": "2026-12-01 05:09"
+      "spread": 125.71,
+      "spread_pct": 7.15,
+      "fetched_at": "2026-12-01 05:24"
     },
     "EUR_NGN": {
       "foreign": "EUR",
@@ -34,11 +34,11 @@
       "country": "Nigeria",
       "sym": "\u20a6",
       "parallel_label": "Parallel market",
-      "parallel_rate": 1508.76,
+      "parallel_rate": 1508.54,
       "cbn_rate": 1472.99,
-      "spread": 35.77,
-      "spread_pct": 2.43,
-      "fetched_at": "2026-12-01 05:09"
+      "spread": 35.55,
+      "spread_pct": 2.41,
+      "fetched_at": "2026-12-01 05:24"
     }
   }
 }
